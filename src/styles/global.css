@@ -1,0 +1,98 @@
+@import url("./reset.css");
+@import url("./font.css");
+@import url("./tokens.css");
+@import url("./utils.css");
+@import url("./layout.css");
+@import url("./node.css");
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-flow: column;
+}
+
+main {
+  flex: 1 0 0;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  color: var(--color-fg);
+  background: var(--color-bg);
+  scroll-behavior: smooth;
+  font-family: var(--font-sans-serif);
+
+  text-rendering: optimizeSpeed;
+}
+
+h1,
+h2 {
+  font-weight: 900;
+}
+
+h2,
+h3 {
+  max-width: 30ch;
+}
+
+h1 {
+  max-width: 15ch;
+}
+
+hr {
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: var(--border-radius);
+}
+
+a {
+  color: currentColor;
+  transition: all 0.2s ease;
+}
+
+figcaption {
+  font-size: var(--size-300);
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+blockquote {
+  max-width: max-content;
+  padding-left: var(--size-600);
+  border-left: 5px solid;
+  font-style: italic;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+::selection {
+  color: var(--color-bg);
+  background: var(--color-hl);
+}
+
+li,
+p {
+  max-width: 60ch;
+}
+
+code,
+pre {
+  font-family:
+    Space Mono,
+    monospace;
+}
+
+pre:not([class]) {
+  border: var(--border);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-01) var(--spacing-02);
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+time {
+  font-feature-settings: "tnum", "tnum";
+  font-variant-numeric: tabular-nums;
+}

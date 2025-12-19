@@ -1,0 +1,12 @@
+.c-node {
+  padding: var(--spacing-q) var(--spacing-01);
+  border-radius: var(--border-radius);
+}
+
+.c-node-header {
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-01);
+}
